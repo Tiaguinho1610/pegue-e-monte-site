@@ -1,0 +1,20 @@
+PEGUE E MONTE — SITE
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta "pegue_e_monte_site".
+3. Dê dois cliques em index.html para abrir no navegador.
+   Para editar, abra a pasta no Visual Studio Code.
+
+Antes de publicar:
+- WhatsApp configurado: (51) 99957-1578. O botão de orçamento abre uma conversa com a marca.
+- Instagram já incluído: https://www.instagram.com/pegueemontemm/
+- Atualize textos, temas, fotos, cidade, endereço e redes sociais conforme os dados da marca.
+- Os três cartões de kits são ilustrações feitas em CSS, não fotos de produtos reais.
+- A logo foi recortada da imagem enviada.
+
+Arquivos:
+- index.html: conteúdo e estrutura
+- style.css: cores, layout e responsividade
+- script.js: menu mobile e ano do rodapé
+- assets/logo-pegue-e-monte.jpg: logo recortada
