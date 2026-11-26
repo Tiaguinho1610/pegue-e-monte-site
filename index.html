@@ -11,12 +11,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Pegue e Monte - início">
       <img src="assets/logo-pegue-e-monte.jpg" alt="Logo Pegue e Monte">
     </a>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav">
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="menu-principal" aria-label="Menu principal">
       <a href="#inicio">Início</a>
       <a href="#sobre">A marca</a>
       <a href="#kits">Nossos kits</a>
@@ -62,18 +65,18 @@
         <p>Inspire-se com algumas ideias de decoração. Consulte os temas e a disponibilidade.</p>
       </div>
       <div class="kit-grid">
-        <article class="kit-card kit-a">
+        <a class="kit-card kit-a" href="https://wa.me/5551999571578?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20o%20kit%20Festa%20delicada." target="_blank" rel="noopener" aria-label="Consultar kit Festa delicada no WhatsApp">
           <div class="kit-visual"><span class="visual-number">01</span><div class="arch arch-a"></div><div class="balloon b1"></div><div class="balloon b2"></div><div class="plinth"></div></div>
           <div class="kit-info"><div><h3>Festa delicada</h3><p>Uma composição leve e acolhedora.</p></div><span class="arrow">↗</span></div>
-        </article>
-        <article class="kit-card kit-b">
+        </a>
+        <a class="kit-card kit-b" href="https://wa.me/5551999571578?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20o%20kit%20Doce%20celebra%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Consultar kit Doce celebração no WhatsApp">
           <div class="kit-visual"><span class="visual-number">02</span><div class="arch arch-b"></div><div class="balloon b3"></div><div class="balloon b4"></div><div class="plinth"></div></div>
           <div class="kit-info"><div><h3>Doce celebração</h3><p>Para aniversários e momentos especiais.</p></div><span class="arrow">↗</span></div>
-        </article>
-        <article class="kit-card kit-c">
+        </a>
+        <a class="kit-card kit-c" href="https://wa.me/5551999571578?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20o%20kit%20Minimalista." target="_blank" rel="noopener" aria-label="Consultar kit Minimalista no WhatsApp">
           <div class="kit-visual"><span class="visual-number">03</span><div class="arch arch-c"></div><div class="balloon b5"></div><div class="balloon b6"></div><div class="plinth"></div></div>
           <div class="kit-info"><div><h3>Minimalista</h3><p>Beleza nos detalhes e simplicidade.</p></div><span class="arrow">↗</span></div>
-        </article>
+        </a>
       </div>
       <p class="fine-print">As imagens acima são ilustrações conceituais. Peça fotos dos kits e temas disponíveis no atendimento.</p>
     </section>
